@@ -1,0 +1,10 @@
+# Local runtime / credentials (never commit)
+auth.json
+github_token
+*.log
+*.sqlite
+*.sqlite*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
